@@ -1,0 +1,16 @@
+{
+  "name": "telegram-stars-bot",
+  "version": "2.0.0",
+  "description": "Telegram Stars payment bot — node-telegram-bot-api + Express + Webhook + SQLite",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "express": "^4.21.2",
+    "sql.js": "^1.11.0",
+    "dotenv": "^16.4.7"
+  }
+}
